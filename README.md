@@ -17,7 +17,7 @@ Computer Science & Statistics | Lesotho
 
 ## About Me
 
-I am a Computer Science and Statistics student at the
+I am a Computer Science and Statistics Graduate from the
 National University of Lesotho, with practical experience
 in software development, enterprise systems, database
 management and statistical analysis.
